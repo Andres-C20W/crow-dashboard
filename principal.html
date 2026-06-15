@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>CROW</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+          <div class="header">
+            <h1>CROW</h1>
+          </div>
+
+<!--Contenedor de las frases-->
+          <div class="top-bar">
+            <p id="daily-quote"></p>
+          </div>
+         
+            <div class="container">
+
+<!--Contenedor izquierdo-->  
+                <div class="sidebar">
+                <div class="ia-container">
+
+                    <!-- indicador de estado -->
+                    <div class="ia-status">
+                        <div class="ia-orb" id="crow-orb"></div>
+                        <span>SISTEMA ACTIVO</span>
+                    </div>
+
+                    <!-- logo -->
+                    <div class="crow-core-wrapper">
+                        <img src="crow-logo.svg" alt="CROW" class="crow-logo">
+                        <div class="skull-glow"></div>
+                    </div>
+
+                    <!-- pantalla -->
+                    <div class="ia-display" id="crow-display">
+                    <p>Esperando órdenes, señor...</p>
+                    </div>
+
+                    <!-- input -->
+                    <div class="ia-input-area">
+                        <input type="text" id="user-input" placeholder="Escribe un comando..." autocomplete="off"> 
+                        <button id="send-btn">➤</button>
+                    </div>
+
+                </div>
+                </div>
+
+
+<!--Contenedor central-->
+                <div class="main">
+                    <div class="calendar-container">
+                        <div class="calendar-header">
+                            <button id="cal-prev">◄</button>
+                            <h2 id="calendar-title">MONTHLY SCHEDULE</h2>
+                            <button id="cal-next">►</button>
+                        </div>
+                        <table id="schedule"></table>
+                    </div>
+                </div>
+<!--Contenedor derecho-->
+                <div class="right">
+                                        
+                    <div class="widget clock">
+                        <h3>Hora</h3>
+                        <p id="clock"></p>
+                    </div>
+
+                    <div class="widget weather">
+                        <h3>Clima</h3>
+                        <p id="weather-icon"></p>
+                        <p id="weather-desc"></p>
+                        <p id="weather-temp"></p>
+                    </div>
+
+                    <div class="widget music">
+                        <h3>Música</h3>
+
+                        <img id="cover" src="" alt="cover">
+
+                        <p id="song-name">Sin canción</p>
+
+                        <input type="range" id="progress" value="0">
+                        <p id="time">00:00 / 00:00</p>
+
+                        <div class="controls">
+                        <button id="prev-btn">◄◄</button>
+                        <button id="play-btn">►</button>
+                        <button id="next-btn">►►</button>
+                        </div>
+
+                        <audio id="audio"></audio>
+                    </div>
+
+                </div>
+
+            </div>
+
+        <script type="module" src="main.js"></script>
+    </body>
+</html>
